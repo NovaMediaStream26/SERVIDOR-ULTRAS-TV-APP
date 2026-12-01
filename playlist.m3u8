@@ -35,3 +35,29 @@ http://45.228.234.62:8000/play/a058/index.m3u8
 http:\\216.225.195.132\live\2408afda-ac5d-446c-9b74-7a2fcfa600b0\24226fe2f64111d9\index.m3u8
 #EXTINF:-1 group-title="AGENDA", ATLETICO BUCARAMANGA VS DEPORTIVO CALI 17:20 PM
 http://152.231.29.139:8000/play/a0je/index.m3u8
+#EXTINF:-1 group-title="AGENDA", PORTMORE UNITED VS MOUNT PLEASANT 6PM
+http://zonacero.lat:8080/live/laura/12345678/501320.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: 76ERS VS GRIZZLIES 6PM
+http://zonacero.lat:8080/live/laura/12345678/501322.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: CAVALIERS VS PACERS 6PM
+http://zonacero.lat:8080/live/laura/12345678/501321.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: HEAT VS HAWKS 18:30 PM
+http://zonacero.lat:8080/live/laura/12345678/501334.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: BULLS VS KNICKS 7PM
+http://zonacero.lat:8080/live/laura/12345678/501338.m3u8
+#EXTINF:-1 group-title="AGENDA", NHL: BRUINS VS AVALANCHE 7PM
+http://38.134.250.110:8000/play/a015/index.m3u8
+#EXTINF:-1 group-title="AGENDA", ESTADOS UNIDOS F VS JAMAICA F 19:30 PM
+http://45.228.234.62:8000/play/a058/index.m3u8
+#EXTINF:-1 group-title="AGENDA", ESTADOS UNIDOS F VS JAMAICA F OPCION 2
+http:\\216.225.195.132\live\2408afda-ac5d-446c-9b74-7a2fcfa600b0\24226fe2f64111d9\index.m3u8
+#EXTINF:-1 group-title="AGENDA", AMERICA CALI VS MILLONARIOS 19:30 PM
+http://152.231.29.139:8000/play/a0je/index.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: ROCKETS VS RAPTORS 19:30 PM
+http://zonacero.lat:8080/live/laura/12345678/501348.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: SUNS VS CLIPPERS 8PM
+http://zonacero.lat:8080/live/laura/12345678/501349.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: WARRIORS VS JAZZ 9PM
+http://zonacero.lat:8080/live/laura/12345678/501358.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: TRAIL BLAZERS VS TIMBERWOLVES 10PM
+http://zonacero.lat:8080/live/laura/12345678/501364.m3u8
