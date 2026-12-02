@@ -127,6 +127,8 @@ http://zonacero.lat:8080/live/laura/12345678/503763.m3u8
 http://zonacero.lat:8080/live/laura/12345678/503766.m3u8
 #EXTINF:-1 group-title="AGENDA", NHL: BLUES VS PENGUINS 7PM
 http://zonacero.lat:8080/live/laura/12345678/503769.m3u8
+#EXTINF:-1 group-title="AGENDA", LOBOS UPNFM VS MOTAGUA 7PM
+https://streaming.onnethn.com/DEPORTES_TVC/playlist.m3u8
 #EXTINF:-1 group-title="AGENDA", ATLETICO NACIONAL VS SANTA FE 19:30 PM
 http://152.231.29.139:8000/play/a0je/index.m3u8
 #EXTINF:-1 group-title="AGENDA", ATLETICO NACIONAL VS SANTA FE OPCION 2
@@ -141,6 +143,8 @@ http:\\45.228.234.62:8000\play\a008\index.m3u8
 http:\\216.225.195.132\live\2408afda-ac5d-446c-9b74-7a2fcfa600b0\24226fe2f64111d9\index.m3u8
 #EXTINF:-1 group-title="AGENDA", NBA: SUNS VS KINGS 8PM
 http://zonacero.lat:8080/live/laura/12345678/503775.m3u8
+#EXTINF:-1 group-title="AGENDA", GUASTATOYA VS XELAJU MC 8PM
+http://190.61.101.11:7050/play/a0a4/index.m3u8
 #EXTINF:-1 group-title="AGENDA", NHL: MAMMOTH VS JETS 20:30 PM
 http://zonacero.lat:8080/live/laura/12345678/503783.m3u8
 #EXTINF:-1 group-title="AGENDA", SJ EARTHQUAKES VS HOUSTON DYNAMO 9PM
