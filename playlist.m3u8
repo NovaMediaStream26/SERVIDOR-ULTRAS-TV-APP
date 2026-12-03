@@ -1,12 +1,7 @@
 #EXTM3U
 
 # --- SECCIÓN: AGENDA ---
-#EXTINF:-1 group-title="AGENDA", NHL: MAMMOTH VS JETS 20:30 PM
-http://zonacero.lat:8080/live/laura/12345678/503783.m3u8
-#EXTINF:-1 group-title="AGENDA", SJ EARTHQUAKES VS HOUSTON DYNAMO 9PM
-http://zonacero.lat:8080/live/laura/12345678/503785.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: CLIPPERS VS TIMBERWOLVES 21:30 PM
-http://zonacero.lat:8080/live/laura/12345678/503788.m3u8
+
 #EXTINF:-1 group-title="AGENDA", NATACION: SESION VESPERTINA 5AM
 http://38.190.100.202:8000/play/a05m/index.m3u8
 #EXTINF:-1 group-title="AGENDA", ITALIA U17 VS BELGICA U17 7AM
@@ -59,3 +54,25 @@ http://186.33.0.57:8000/play/a065/index.m3u8
 http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/5590.m3u8
 #EXTINF:-1 group-title="AGENDA", COQUIMBO UNIDO VS UNIVERSIDAD CHILE 3PM
 http://190.83.15.112:8000/play/a0ex/index.m3u8
+#EXTINF:-1 group-title="AGENDA", LIVERPOOL VS PEÑAROL 5PM
+http://zonacero.lat:8080/live/laura/12345678/503889.m3u8
+#EXTINF:-1 group-title="AGENDA", NHL: MAPLE LEAFS VS PANTHERS 6PM
+http://zonacero.lat:8080/live/laura/12345678/503905.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: HEAT VS WIZARDS 18:30 PM
+http://zonacero.lat:8080/live/laura/12345678/503906.m3u8
+#EXTINF:-1 group-title="AGENDA", NHL: FLYERS VS ISLANDERS 18:30 PM
+http://zonacero.lat:8080/live/laura/12345678/503909.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: BULLS VS CAVALIERS 7PM
+http://zonacero.lat:8080/live/laura/12345678/503912.m3u8
+#EXTINF:-1 group-title="AGENDA", NFL: RAMS VS CHIEFS 19:15 PM
+http://38.134.250.110:8000/play/a01a/index.m3u8
+#EXTINF:-1 group-title="AGENDA", MONTERREY VS GUADALAJARA 9PM
+http:\\45.228.234.62:8000\play\a05x\index.m3u8
+#EXTINF:-1 group-title="AGENDA", MONTERREY VS GUADALAJARA OPCION 2
+http:\\216.225.195.132\live\2408afda-ac5d-446c-9b74-7a2fcfa600b0\24226fe2f64111d9\index.m3u8
+#EXTINF:-1 group-title="AGENDA", MONTERREY VS GUADALAJARA OPCION 3
+http://186.33.0.57:8000/play/a05v/index.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: TRAIL BLAZERS VS JAZZ 9PM
+http://zonacero.lat:8080/live/laura/12345678/503941.m3u8
+#EXTINF:-1 group-title="AGENDA", NHL: KRAKEN VS STARS 9PM
+http://zonacero.lat:8080/live/laura/12345678/503951.m3u8
