@@ -2,12 +2,6 @@
 
 # --- SECCIÓN: AGENDA ---
 
-#EXTINF:-1 group-title="AGENDA", NFL: TEXANS VS STEELERS 19:20 PM
-http://38.134.250.110:8000/play/a00r/index.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: KINGS VS NUGGETS 8PM
-http://zonacero.lat:8080/live/laura/12345678/506237.m3u8
-#EXTINF:-1 group-title="AGENDA", GUADALAJARA VS MONTERREY 20:07 PM
-http://190.108.91.206:9050/play/a089/index.m3u8
 #EXTINF:-1 group-title="AGENDA", JAPON U17 VS FRANCIA U17 7AM
 http://38.190.100.202:8000/play/a05m/index.m3u8
 #EXTINF:-1 group-title="AGENDA", ITALIA U17 VS BRASIL U17 8AM
@@ -30,3 +24,17 @@ http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/25128.m3u8
 http://38.134.250.110:8000/play/a00r/index.m3u8
 #EXTINF:-1 group-title="AGENDA", VENEZIA VS SASSUOLO OPCION 2
 http://45.228.234.62:8000/play/a059/index.m3u8
+#EXTINF:-1 group-title="AGENDA", FIORENTINA VS CAGLIARI 13:45 PM
+http://38.134.250.110:8000/play/a00r/index.m3u8
+#EXTINF:-1 group-title="AGENDA", FIORENTINA VS CAGLIARI OPCION 2
+http://45.228.234.62:8000/play/a059/index.m3u8
+#EXTINF:-1 group-title="AGENDA", SEVILLA VS MALAGA 2PM
+http://179.43.96.253:8000/play/a24w/index.m3u8
+#EXTINF:-1 group-title="AGENDA", SEVILLA VS MALAGA OPCION 2
+http://181.119.177.253:8000/play/a0dz/index.m3u8
+#EXTINF:-1 group-title="AGENDA", SEVILLA VS MALAGA OPCION 3
+http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/5758.m3u8
+#EXTINF:-1 group-title="AGENDA", SEVILLA VS MALAGA OPCION 4
+http://38.188.186.47:4000/play/Ji198/index.m3u8
+#EXTINF:-1 group-title="AGENDA", NFL: COWBOYS VS SEAHAWKS 19:15 PM
+http://38.134.250.110:8000/play/a00r/index.m3u8
