@@ -46,3 +46,19 @@ http:\\fortv.cc:8080\live\shidarn@yahoo.com\zPNLXyt8sg\10454.m3u8
 http://38.134.250.110:8000/play/a017/index.m3u8
 #EXTINF:-1 group-title="AGENDA", AEK ATHENS VS GALATASARAY OPCION 2
 http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/5670.m3u8
+#EXTINF:-1 group-title="AGENDA", WEST HAM VS MIDDLESBOROUGH 2PM
+http://zonacero.lat:8080/live/laura/12345678/506553.m3u8
+#EXTINF:-1 group-title="AGENDA", REAL CARTAGENA VS ENVIGADO 16:45 PM
+http://152.231.29.139:8000/play/a0je/index.m3u8
+#EXTINF:-1 group-title="AGENDA", UNIVERSITARIO VS ALIANZA LIMA 5PM
+http://190.108.83.69:8000/play/a083/index.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: CELTICS VS HAWKS 6PM
+http://zonacero.lat:8080/live/laura/12345678/506567.m3u8
+#EXTINF:-1 group-title="AGENDA", MILLONARIOS VS DEPORTIVO CALI 19:05 PM
+http://152.231.29.139:8000/play/a0je/index.m3u8
+#EXTINF:-1 group-title="AGENDA", MILLONARIOS VS DEPORTIVO CALI OPCION 2
+http:\\216.225.195.132\live\2408afda-ac5d-446c-9b74-7a2fcfa600b0\b75570c0dc3e482b\index.m3u8
+#EXTINF:-1 group-title="AGENDA", AMERICA CALI VS ATLETICO BUCARAMANGA 19:15 PM
+http:\\181.78.8.199:8000\play\a0cc\index.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: SPURS VS GRIZZLIES 20:30 PM
+http://zonacero.lat:8080/live/laura/12345678/506630.m3u8
