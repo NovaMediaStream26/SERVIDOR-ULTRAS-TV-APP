@@ -10,6 +10,8 @@ http://38.190.100.202:8000/play/a05m/index.m3u8
 https://manotv.s.gy/Sp2/index.m3u8
 #EXTINF:-1 group-title="AGENDA", PALMEIRAS VS TOLUCA 11AM
 https://manotv.s.gy/Sp1/index.m3u8
+#EXTINF:-1 group-title="AGENDA", MIXCO VS MUNICIPAL 11AM
+http://181.78.106.127:5000/play/ca022/index.m3u8
 #EXTINF:-1 group-title="AGENDA", REAL BETIS VS COMO 11:45 AM
 http://38.134.250.110:8000/play/a00q/index.m3u8
 #EXTINF:-1 group-title="AGENDA", REAL BETIS VS COMO OPCION 2
@@ -78,5 +80,9 @@ http://190.93.224.42/AMERICA-TV/index.m3u8
 http:\\181.78.8.199:8000\play\a0cc\index.m3u8
 #EXTINF:-1 group-title="AGENDA", SANTA FE VS INDEPENDIENTE MEDELLIN 18:30 PM
 http://152.231.29.139:8000/play/a0je/index.m3u8
+#EXTINF:-1 group-title="AGENDA", REAL ESPAÑA VS OLIMPIA 19:30 PM
+https://streaming.onnethn.com/DEPORTES_TVC/playlist.m3u8
+#EXTINF:-1 group-title="AGENDA", ALAJUELENSE VS SAPRISSA 8PM
+http:\\190.83.15.112:8000\play\a0bj\index.m3u8
 #EXTINF:-1 group-title="AGENDA", GUADALAJARA F VS MONTERREY F 20:07 PM
 http:\\216.225.195.132\live\2408afda-ac5d-446c-9b74-7a2fcfa600b0\b75570c0dc3e482b\index.m3u8
