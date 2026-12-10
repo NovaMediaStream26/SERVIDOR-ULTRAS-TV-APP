@@ -116,3 +116,43 @@ http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/5667.m3u8
 http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/58116.m3u8
 #EXTINF:-1 group-title="AGENDA", LEVSKI SOFIA VS LILLESTROM 2PM
 http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/5668.m3u8
+#EXTINF:-1 group-title="AGENDA", LEICESTER CITY VS SHEFFIELD WEDNESDAY 2PM
+http://zonacero.lat:8080/live/laura/12345678/506888.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: BULLS VS MAGIC 6PM
+http://zonacero.lat:8080/live/laura/12345678/506917.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: PISTONS VS 76ERS 6PM
+http://zonacero.lat:8080/live/laura/12345678/506919.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: KNICKS VS HORNETS 6PM
+http://zonacero.lat:8080/live/laura/12345678/506916.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: PACERS VS WIZARDS 6PM
+http://zonacero.lat:8080/live/laura/12345678/506918.m3u8
+#EXTINF:-1 group-title="AGENDA", NHL: PENGUINS VS PANTHERS 6PM
+http://38.134.250.110:8000/play/a00s/index.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: CAVALIERS VS HEAT 18:30 PM
+http://zonacero.lat:8080/live/laura/12345678/506937.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: PELICANS VS NETS 18:30 PM
+http://zonacero.lat:8080/live/laura/12345678/506936.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: RAPTORS VS BUCKS 7PM
+http://zonacero.lat:8080/live/laura/12345678/506943.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: TRAIL BLAZERS VS MAVERICKS 7PM
+http://zonacero.lat:8080/live/laura/12345678/506944.m3u8
+#EXTINF:-1 group-title="AGENDA", NFL: VIKINGS VS PATRIOTS 19:15 PM
+http://38.134.250.110:8000/play/a01a/index.m3u8
+#EXTINF:-1 group-title="AGENDA", CRUZ AZUL VS GUADALAJARA 8PM
+http:\\45.228.234.62:8000\play\a05x\index.m3u8
+#EXTINF:-1 group-title="AGENDA", CRUZ AZUL VS GUADALAJARA OPCION 2
+http:\\45.228.234.62:8000\play\a008\index.m3u8
+#EXTINF:-1 group-title="AGENDA", CRUZ AZUL VS GUADALAJARA OPCION 3
+http:\\216.225.195.132\live\2408afda-ac5d-446c-9b74-7a2fcfa600b0\24226fe2f64111d9\index.m3u8
+#EXTINF:-1 group-title="AGENDA", CRUZ AZUL VS GUADALAJARA OPCION 4
+http://186.33.0.57:8000/play/a05v/index.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: THUNDER VS SUNS 8PM
+http://zonacero.lat:8080/live/laura/12345678/506953.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: TIMBERWOLVES VS KINGS 9PM
+http://zonacero.lat:8080/live/laura/12345678/506969.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: NUGGETS VS WARRIORS 9PM
+http://zonacero.lat:8080/live/laura/12345678/506967.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: JAZZ VS LAKERS 9PM
+http://zonacero.lat:8080/live/laura/12345678/506968.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: ROCKETS VS CLIPPERS 21:30 PM
+http://zonacero.lat:8080/live/laura/12345678/506970.m3u8
