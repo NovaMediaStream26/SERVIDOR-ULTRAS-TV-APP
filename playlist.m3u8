@@ -10,3 +10,35 @@ http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/57560.m3u8
 http:\\216.225.195.132\live\2408afda-ac5d-446c-9b74-7a2fcfa600b0\b75570c0dc3e482b\index.m3u8
 #EXTINF:-1 group-title="AGENDA", SORTEO MUNDIAL FEMENINO 2027 10:30 AM
 http://179.43.96.253:8000/play/a24w/index.m3u8
+#EXTINF:-1 group-title="AGENDA", CORUM VS AMEDSPOR 11AM
+http://zonacero.lat:8080/live/laura/12345678/507140.m3u8
+#EXTINF:-1 group-title="AGENDA", MAGDEBURG VS NUREMBERG 11:30 AM
+http://190.7.19.206:8098/play/a0mo/index.m3u8
+#EXTINF:-1 group-title="AGENDA", ARMINIA BIELEFELD VS KAISERLAUTERN 11:30 AM
+http://zonacero.lat:8080/live/laura/12345678/507141.m3u8
+#EXTINF:-1 group-title="AGENDA", TENIS: NEXT GEN ATP ROUND ROBIN DIA 3 12:30 PM
+http://38.134.250.110:8000/play/a00s/index.m3u8
+#EXTINF:-1 group-title="AGENDA", HAMBURGO VS SCHALKE 04 13:30 PM
+http://38.134.250.110:8000/play/a01a/index.m3u8
+#EXTINF:-1 group-title="AGENDA", ALMERIA VS ALBACETE 13:30 PM
+http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/25128.m3u8
+#EXTINF:-1 group-title="AGENDA", UDINESE VS FROSINONE 13:45 PM
+http://zonacero.lat:8080/live/laura/12345678/507151.m3u8
+#EXTINF:-1 group-title="AGENDA", AUXERRE VS TOULOUSE 13:45 PM
+http://zonacero.lat:8080/live/laura/12345678/507150.m3u8
+#EXTINF:-1 group-title="AGENDA", ELCHE VS SEVILLA 2PM
+http://38.134.250.110:8000/play/a00r/index.m3u8
+#EXTINF:-1 group-title="AGENDA", ELCHE VS SEVILLA OPCION 2
+http://181.119.177.253:8000/play/a0dz/index.m3u8
+#EXTINF:-1 group-title="AGENDA", ELCHE VS SEVILLA OPCION 3
+http:\\45.228.234.62:8000\play\a05x\index.m3u8
+#EXTINF:-1 group-title="AGENDA", ELCHE VS SEVILLA OPCION 4
+http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/5758.m3u8
+#EXTINF:-1 group-title="AGENDA", ELCHE VS SEVILLA OPCION 5
+http://38.188.186.47:4000/play/Ji198/index.m3u8
+#EXTINF:-1 group-title="AGENDA", BOLTON VS WREXHAM 2PM
+http:\\38.190.100.202:8000\play\a05o\index.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: SPURS VS CELTICS 7PM
+http://zonacero.lat:8080/live/laura/12345678/507181.m3u8
+#EXTINF:-1 group-title="AGENDA", BOX: ERIK MILOC VS SAMUEL AVENDAÑO 7PM
+http://38.134.250.110:8000/play/a00r/index.m3u8
