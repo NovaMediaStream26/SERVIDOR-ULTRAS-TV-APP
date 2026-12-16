@@ -2,10 +2,6 @@
 
 # --- SECCIÓN: AGENDA ---
 
-#EXTINF:-1 group-title="AGENDA", NBA: SPURS VS CAVALIERS 7PM
-http://zonacero.lat:8080/live/laura/12345678/512661.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: NUGGETS VS TRAIL BLAZERS 10PM
-http://zonacero.lat:8080/live/laura/12345678/512677.m3u8
 #EXTINF:-1 group-title="AGENDA", AL FAYHA VS AL NASRR 10AM
 http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/57560.m3u8
 #EXTINF:-1 group-title="AGENDA", AL FAYHA VS AL NASRR OPCION 2
@@ -63,46 +59,46 @@ http://38.188.186.47:4000/play/Ji198/index.m3u8
 #EXTINF:-1 group-title="AGENDA", ROMA F VS REAL MADRID F 2PM
 http://38.134.250.110:8000/play/a00s/index.m3u8
 #EXTINF:-1 group-title="AGENDA", PSG F VS JUVENTUS F 2PM
-
+http://zonacero.lat:8080/live/laura/12345678/516280.m3u8
 #EXTINF:-1 group-title="AGENDA", INTER MILAN F VS ARSENAL F 2PM
-
-#EXTINF:-1 group-title="AGENDA", MANCHESTER CITY F VS AUSTRIA VIENA F 2PM
-
+http://zonacero.lat:8080/live/laura/12345678/516277.m3u8
 #EXTINF:-1 group-title="AGENDA", LEUVEN F VS CHELSEA F 2PM
-
+http://zonacero.lat:8080/live/laura/12345678/516278.m3u8
 #EXTINF:-1 group-title="AGENDA", LYONN F VS HACKEN F 2PM
-
+http://zonacero.lat:8080/live/laura/12345678/516279.m3u8
 #EXTINF:-1 group-title="AGENDA", KOGE F VS BENFICA F 2PM
-
+http://zonacero.lat:8080/live/laura/12345678/516276.m3u8
 #EXTINF:-1 group-title="AGENDA", SERVETTE F VS PARIS FC F 2PM
-
+http://zonacero.lat:8080/live/laura/12345678/516274.m3u8
 #EXTINF:-1 group-title="AGENDA", SPORTING LISBOA VS ATLETICO CP 14:30 PM
 http:\\38.190.100.202:8000\play\a06n\index.m3u8
 #EXTINF:-1 group-title="AGENDA", NBA: WIZARD VS CELTICS 6PM
 http://38.134.250.110:8000/play/a00r/index.m3u8
 #EXTINF:-1 group-title="AGENDA", NBA: WARRIORS VS PACERS 6PM
-
+http://zonacero.lat:8080/live/laura/12345678/516296.m3u8
 #EXTINF:-1 group-title="AGENDA", NBA: CAVALIERS VS MAGIC 6PM
-
+http://zonacero.lat:8080/live/laura/12345678/516297.m3u8
 #EXTINF:-1 group-title="AGENDA", NBA: SUNS VS PISTONS 6PM
-
+http://zonacero.lat:8080/live/laura/12345678/516295.m3u8
 #EXTINF:-1 group-title="AGENDA", NBA: CLIPPERS VS HORNETS 6PM
-
+http://zonacero.lat:8080/live/laura/12345678/516294.m3u8
 #EXTINF:-1 group-title="AGENDA", ATLETICO BUCARAMANGA VS SANTA FE 18:30 PM
 http://152.231.29.139:8000/play/a0je/index.m3u8
 #EXTINF:-1 group-title="AGENDA", NBA: SPURS VS RAPTORS 18:30 PM
-
+http://zonacero.lat:8080/live/laura/12345678/516319.m3u8
 #EXTINF:-1 group-title="AGENDA", NBA: MAVERICKS VS NETS 18:30 PM
-
+http://zonacero.lat:8080/live/laura/12345678/516318.m3u8
 #EXTINF:-1 group-title="AGENDA", NBA: JAZZ VS BULLS 7PM
-
+http://zonacero.lat:8080/live/laura/12345678/516325.m3u8
 #EXTINF:-1 group-title="AGENDA", NBA: KINGS VS THUNDER 7PM
-
+http://zonacero.lat:8080/live/laura/12345678/516328.m3u8
 #EXTINF:-1 group-title="AGENDA", NBA: HEAT VS GRIZZLIES 7PM
-
+http://zonacero.lat:8080/live/laura/12345678/516326.m3u8
 #EXTINF:-1 group-title="AGENDA", NBA: KNICKS VS PELICANS 7PM
-
+http://zonacero.lat:8080/live/laura/12345678/516327.m3u8
 #EXTINF:-1 group-title="AGENDA", NBA: BUCKS VS ROCKETS 19:30 PM
-
+http://zonacero.lat:8080/live/laura/12345678/516332.m3u8
+#EXTINF:-1 group-title="AGENDA", MARATHON VS OLIMPIA 8PM
+https://streaming.onnethn.com/DEPORTES_TVC/playlist.m3u8
 #EXTINF:-1 group-title="AGENDA", NBA: LAKERS VS TIMBERWOLVES 20:30 PM
 http://38.134.250.110:8000/play/a00r/index.m3u8
