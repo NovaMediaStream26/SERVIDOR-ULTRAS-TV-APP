@@ -85,9 +85,9 @@ http:\\38.190.100.202:8000\play\a06n\index.m3u8
 #EXTINF:-1 group-title="AGENDA", BENFICA VS TONDELA OPCION 2
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 #EXTINF:-1 group-title="AGENDA", NBA: MAVERICKS VS 76ERS 6PM
-
+http://zonacero.lat:8080/live/laura/12345678/517812.m3u8
 #EXTINF:-1 group-title="AGENDA", NBA: TRAIL BLAZERS VS PACERS 6PM
-
+http://zonacero.lat:8080/live/laura/12345678/517811.m3u8
 #EXTINF:-1 group-title="AGENDA", NFL: 49ERS VS CHARGERS 19:15 PM
 http://38.134.250.110:8000/play/a01a/index.m3u8
 #EXTINF:-1 group-title="AGENDA", NBA: HAWKS VS NUGGETS 8PM
