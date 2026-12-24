@@ -2,37 +2,7 @@
 
 # --- SECCIÓN: AGENDA ---
 
-#EXTINF:-1 group-title="AGENDA", EUROLIGA: DUBAI BASKETBALL VS PANATHINAIKOS 10AM
-http:\\38.190.100.202:8000\play\a09q\index.m3u8
-#EXTINF:-1 group-title="AGENDA", AL NASRR VS AL AHLI 10AM
-http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/57560.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: PISTONS VS HAWKS 6PM
-http://zonacero.lat:8080/live/laura/12345678/521989.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: HORNETS VS MAGIC 6PM
-http://zonacero.lat:8080/live/laura/12345678/521990.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: CAVALIERS VS WIZARDS 6PM
-http://zonacero.lat:8080/live/laura/12345678/521991.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: TRAIL BLAZERS VS CELTICS 18:30 PM
-http://zonacero.lat:8080/live/laura/12345678/521994.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: BULLS VS HEAT 18:30 PM
-http://zonacero.lat:8080/live/laura/12345678/521996.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: SPURS VS NETS 18:30 PM
-http://zonacero.lat:8080/live/laura/12345678/521995.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: JAZZ VS KNICKS 18:30 PM
-http://zonacero.lat:8080/live/laura/12345678/521997.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: ROCKETS VS 76ERS 18:30 PM
-http://zonacero.lat:8080/live/laura/12345678/521998.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: THUNDER VS PELICANS 7PM
-http://zonacero.lat:8080/live/laura/12345678/522004.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: TIMBERWOLVES VS BUCKS 7PM
-http://zonacero.lat:8080/live/laura/12345678/522003.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: RAPTORS VS GRIZZLIES 7PM
-http://zonacero.lat:8080/live/laura/12345678/522002.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: PACERS VS SUNS 8PM
-http://zonacero.lat:8080/live/laura/12345678/522008.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: NUGGETS VS LAKERS 9AM
-http://zonacero.lat:8080/live/laura/12345678/522017.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: MAVERICKS VS KNICKS 9PM
-http://zonacero.lat:8080/live/laura/12345678/522018.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: WARRIORS VS CLIPPERS 21:30 PM
-http://zonacero.lat:8080/live/laura/12345678/522019.m3u8
+#EXTINF:-1 group-title="AGENDA", NEW MEXICO BOWL: WYOMING VS TULANE 13:30 PM
+http://38.188.186.47:4000/play/Ji198/index.m3u8
+#EXTINF:-1 group-title="AGENDA", NFL: TEXANS VS EAGLES 19:15 PM
+http://38.134.250.110:8000/play/a01a/index.m3u8
