@@ -2,61 +2,47 @@
 
 # --- SECCIÓN: AGENDA ---
 
-#EXTINF:-1 group-title="AGENDA", LALIGA FC FUTURES: JUVENTUS VS REAL MADRID 5AM
-http://38.190.100.202:8000/play/a05m/index.m3u8
-#EXTINF:-1 group-title="AGENDA", LALIGA FC FUTURES: REAL BETIS VS PSG 05:45 AM
-http://38.190.100.202:8000/play/a05m/index.m3u8
-#EXTINF:-1 group-title="AGENDA", EUROLIGA: FENERBACHE VS PANATHINAIKOS 11:45 AM
+#EXTINF:-1 group-title="AGENDA", EUROLIGA: ANADOLU EFES VS BARCELONA 11:30 AM
 http:\\38.190.100.202:8000\play\a09q\index.m3u8
-#EXTINF:-1 group-title="AGENDA", WREXHAM VS BLACKBURN 12PM
-http:\\38.190.100.202:8000\play\a06n\index.m3u8
-#EXTINF:-1 group-title="AGENDA", WREXHAM VS BLACKBURN OPCION 2
-http://38.134.250.110:8000/play/a01a/index.m3u8
-#EXTINF:-1 group-title="AGENDA", WREXHAM VS BLACKBURN OPCION 3
-http://45.228.234.62:8000/play/a058/index.m3u8
-#EXTINF:-1 group-title="AGENDA", LALIGA FC FUTURES: TERCER PUESTO 12:30 PM
-http://38.190.100.202:8000/play/a05m/index.m3u8
-#EXTINF:-1 group-title="AGENDA", LALIGA FC FUTURES: FINAL 1PM
-http://38.190.100.202:8000/play/a05m/index.m3u8
-#EXTINF:-1 group-title="AGENDA", TOTTENHAM VS BRIGHTON 13:30 PM
+#EXTINF:-1 group-title="AGENDA", NEWCASTLE VS NOTTINGHAM 13:30 PM
 http://38.134.250.110:8000/play/a00r/index.m3u8
-#EXTINF:-1 group-title="AGENDA", TOTTENHAM VS BRIGHTON OPCION 2
-http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/5590.m3u8
-#EXTINF:-1 group-title="AGENDA", HULL CITY VS LEEDS 13:30 PM
-http://zonacero.lat:8080/live/laura/12345678/525907.m3u8
-#EXTINF:-1 group-title="AGENDA", TOROS DEL 6 2PM
-https://dtwn0mjllww8x.cloudfront.net/0_3/index.m3u8
-#EXTINF:-1 group-title="AGENDA", SOUTHAMPTON VS WEST HAM 14:15 PM
-http:\\38.190.100.202:8000\play\a06n\index.m3u8
-#EXTINF:-1 group-title="AGENDA", SOUTHAMPTON VS WEST HAM OPCION 2
-http://38.134.250.110:8000/play/a01a/index.m3u8
-#EXTINF:-1 group-title="AGENDA", SOUTHAMPTON VS WEST HAM OPCION 3
-http://45.228.234.62:8000/play/a058/index.m3u8
-#EXTINF:-1 group-title="AGENDA", EVERTON VS MANCHESTER CITY 14:15 PM
-http://38.134.250.110:8000/play/a00q/index.m3u8
-#EXTINF:-1 group-title="AGENDA", EVERTON VS MANCHESTER CITY OPCION 2
+#EXTINF:-1 group-title="AGENDA", FULHAM VS ARSENAL 13:30 PM
+http://38.134.250.110:8000/play/a015/index.m3u8
+#EXTINF:-1 group-title="AGENDA", FULHAM VS ARSENAL OPCION 2
 http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/5589.m3u8
-#EXTINF:-1 group-title="AGENDA", BENFICA VS SPORTING LISBOA 14:45 PM
-http://179.43.96.253:8000/play/a24w/index.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: BULLS VS HAWKS 6PM
-http://zonacero.lat:8080/live/laura/12345678/525925.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: MAGIC VS HORNETS 6PM
-http://zonacero.lat:8080/live/laura/12345678/525926.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: CLIPPERS VS PACERS 6PM
-http://zonacero.lat:8080/live/laura/12345678/525927.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: HEAT VS MAVERICKS 7PM
-http://181.209.38.115:8000/play/a00j/index.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: SPURS VS GRIZZLIES 7PM
-http://zonacero.lat:8080/live/laura/12345678/525937.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: BUCKS VS THUNDER 7PM
-http://zonacero.lat:8080/live/laura/12345678/525938.m3u8
-#EXTINF:-1 group-title="AGENDA", BASKET: SAN MARTIN VS REGATAS CORRIENTES 19:05 PM
-http:\\177.53.153.207:8000\play\a005\index.m3u8
-#EXTINF:-1 group-title="AGENDA", TOROS TELETICA 19:30 PM
+#EXTINF:-1 group-title="AGENDA", FULHAM VS ARSENAL OPCION 3
+http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/57560.m3u8
+#EXTINF:-1 group-title="AGENDA", MANCHESTER UNITED VS SUNDERLAND 13:30 PM
+http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/5592.m3u8
+#EXTINF:-1 group-title="AGENDA", CRYSTAL PALACE VS BOURNEMOUTH 13:30 PM
+http://38.134.250.110:8000/play/a00s/index.m3u8
+#EXTINF:-1 group-title="AGENDA", COVENTRY CITY VS BRENTFORD 13:30 PM
+http://zonacero.lat:8080/live/laura/12345678/527933.m3u8
+#EXTINF:-1 group-title="AGENDA", EUROLIGA: PARIS BASKET VS ESTRELLA ROJA 13:45 PM
+http:\\38.190.100.202:8000\play\a09q\index.m3u8
+#EXTINF:-1 group-title="AGENDA", ASTON VILLA VS LIVERPOOL 14:15 PM
+http://38.134.250.110:8000/play/a00q/index.m3u8
+#EXTINF:-1 group-title="AGENDA", ASTON VILLA VS LIVERPOOL OPCION 2
+http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/5590.m3u8
+#EXTINF:-1 group-title="AGENDA", IPSWICH VS CHELSEA 14:15 PM
+http://zonacero.lat:8080/live/laura/12345678/527940.m3u8
+#EXTINF:-1 group-title="AGENDA", TOROS TELETICA 3PM
 http://186.33.0.57:8000/play/a01s/index.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: NETS VS TRAIL BLAZERS 9PM
-http://zonacero.lat:8080/live/laura/12345678/525948.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: 76ERS VS KINGS 9PM
-http://zonacero.lat:8080/live/laura/12345678/525949.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: ROCKETS VS LAKERS 21:30 PM
-http://181.209.38.115:8000/play/a00j/index.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: PELICANS VS PISTONS 6PM
+http://zonacero.lat:8080/live/laura/12345678/527953.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: WIZARDS VS RAPTORS 18:30 PM
+http://zonacero.lat:8080/live/laura/12345678/527967.m3u8
+#EXTINF:-1 group-title="AGENDA", FIESTA BOWL: HURRICANES VS UTES 18:30 PM
+http://38.134.250.110:8000/play/a00s/index.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: CELTICS VS BULLS 7PM
+http://zonacero.lat:8080/live/laura/12345678/527974.m3u8
+#EXTINF:-1 group-title="AGENDA", TOROS DEL 6 19:30 PM
+https://dtwn0mjllww8x.cloudfront.net/0_3/index.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: 76ERS VS SUNS 8PM
+http://zonacero.lat:8080/live/laura/12345678/527979.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: KNICKS VS JAZZ 8PM
+http://zonacero.lat:8080/live/laura/12345678/527980.m3u8
+#EXTINF:-1 group-title="AGENDA", CARTAGINES VS SAPRISSA 8PM
+http://45.228.234.62:8000/play/a05z/index.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: ROCKETS VS WARRIORS 9PM
+http://zonacero.lat:8080/live/laura/12345678/527987.m3u8
