@@ -2,33 +2,43 @@
 
 # --- SECCIÓN: AGENDA ---
 
-#EXTINF:-1 group-title="AGENDA", AL ITTIHAD VS AL TAAWOUN 11AM
-http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/57560.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: SPURS VS HORNETS 12PM
-http://zonacero.lat:8080/live/laura/12345678/528070.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: BUCKS VS HAWKS 2PM
-http://zonacero.lat:8080/live/laura/12345678/528086.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: CLIPPERS VS CAVALIERS 2PM
-http://zonacero.lat:8080/live/laura/12345678/528087.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: MAGIC VS PACERS 2PM
-http://zonacero.lat:8080/live/laura/12345678/528088.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: NUGGETS VS TIMBERWOLVES 3PM
-http://zonacero.lat:8080/live/laura/12345678/528097.m3u8
-#EXTINF:-1 group-title="AGENDA", TOROS DEL 6 3PM
-https://dtwn0mjllww8x.cloudfront.net/0_3/index.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: NETS VS KINGS 5PM
-http://zonacero.lat:8080/live/laura/12345678/528114.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: LAKERS VS PELICANS 7PM
-http://zonacero.lat:8080/live/laura/12345678/528124.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: HEAT VS THUNDER 7PM
-http://zonacero.lat:8080/live/laura/12345678/528125.m3u8
-#EXTINF:-1 group-title="AGENDA", NFL: RAVENS VS BENGALS 19:15 PM
+#EXTINF:-1 group-title="AGENDA", MILLWALL VS WOLVERHAMPTON 06:30 AM
 http://38.134.250.110:8000/play/a01a/index.m3u8
-#EXTINF:-1 group-title="AGENDA", NFL: RAVENS VS BENGALS OPCION 2
-http://190.7.19.206:8098/play/a0mo/index.m3u8
-#EXTINF:-1 group-title="AGENDA", TOROS TELETICA 19:30 PM
+#EXTINF:-1 group-title="AGENDA", MILLWALL VS WOLVERHAMPTON OPCION 2
+http:\\38.190.100.202:8000\play\a06n\index.m3u8
+#EXTINF:-1 group-title="AGENDA", MILLWALL VS WOLVERHAMPTON OPCION 3
+http://45.228.234.62:8000/play/a058/index.m3u8
+#EXTINF:-1 group-title="AGENDA", MILLWALL VS WOLVERHAMPTON OPCION 4
+http:\\fortv.cc:8080\live\shidarn@yahoo.com\zPNLXyt8sg\10454.m3u8
+#EXTINF:-1 group-title="AGENDA", AL NASRR VS AL HILAL 10:30 AM
+http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/57560.m3u8
+#EXTINF:-1 group-title="AGENDA", BURNLEY VS SHEFFIELD UNITED 11:30 AM
+http:\\38.190.100.202:8000\play\a06n\index.m3u8
+#EXTINF:-1 group-title="AGENDA", BURNLEY VS SHEFFIELD UNITED OPCION 2
+http://38.134.250.110:8000/play/a01a/index.m3u8
+#EXTINF:-1 group-title="AGENDA", BURNLEY VS SHEFFIELD UNITED OPCION 3
+http://45.228.234.62:8000/play/a059/index.m3u8
+#EXTINF:-1 group-title="AGENDA", LEEDS VS EVERTON 2PM
+http://38.134.250.110:8000/play/a00q/index.m3u8
+#EXTINF:-1 group-title="AGENDA", LEEDS VS EVERTON OPCION 2
+http://31.43.191.142:8080/live/7671768672962/c0d8b95a323e/5589.m3u8
+#EXTINF:-1 group-title="AGENDA", PEACH BOWL: BYU COUGARS VS GEORGIA BULLDOGS 3PM
+http://38.134.250.110:8000/play/a00s/index.m3u8
+#EXTINF:-1 group-title="AGENDA", TOROS TELETICA 3PM
 http://186.33.0.57:8000/play/a01s/index.m3u8
-#EXTINF:-1 group-title="AGENDA", NBA: KNICKS VS SUNS 8PM
-http://zonacero.lat:8080/live/laura/12345678/528133.m3u8
-#EXTINF:-1 group-title="AGENDA", TENIS: UNITED CUP CROACIA VS KAZAJISTAN 8PM
-http:\\177.53.153.207:8000\play\a005\index.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: SPURS VS WIZARDS 4PM
+http://zonacero.lat:8080/live/laura/12345678/528260.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: MAGIC VS PISTONS 18:30 PM
+http://zonacero.lat:8080/live/laura/12345678/528275.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: CLIPPERS VS RAPTORS 18:30 PM
+http://zonacero.lat:8080/live/laura/12345678/528276.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: 76ERS VS BUCKS 7PM
+http://zonacero.lat:8080/live/laura/12345678/528277.m3u8
+#EXTINF:-1 group-title="AGENDA", ROSE BOWL: TEXAS LONGHORNS VS WAKE FOREST 7PM
+http://38.134.250.110:8000/play/a00s/index.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: MAVERICKS VS ROCKETS 19:30 PM
+http://zonacero.lat:8080/live/laura/12345678/528279.m3u8
+#EXTINF:-1 group-title="AGENDA", TOROS DEL 6 19:30 PM
+https://dtwn0mjllww8x.cloudfront.net/0_3/index.m3u8
+#EXTINF:-1 group-title="AGENDA", NBA: CELTICS VS JAZZ 20:30 PM
+http://zonacero.lat:8080/live/laura/12345678/528280.m3u8
